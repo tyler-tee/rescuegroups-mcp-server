@@ -1,0 +1,15 @@
+{
+  "name": "rescuegroups-mcp-server",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-03-10",
+  "compatibility_flags": ["nodejs_compat"],
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["RescueGroupsMCP"] }
+  ],
+  "durable_objects": {
+    "bindings": [
+      { "name": "MCP_OBJECT", "class_name": "RescueGroupsMCP" }
+    ]
+  },
+  "observability": { "enabled": true }
+}
